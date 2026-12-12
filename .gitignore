@@ -9,3 +9,7 @@
 # Source code
 !*.c
 !*.h
+
+# Python
+**/__pycache__
+**/*.py
